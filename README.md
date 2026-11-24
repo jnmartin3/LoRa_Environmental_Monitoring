@@ -42,7 +42,13 @@ La salida del Monitor serie del IDE Arduino del Receptor es como la siguiente:
 
 Por cada dato del emisor aparecen dos registros porque el receptor esta recibiendo señal directa del emisor y del repetidor. La velocidad de viento aparece nula porque se desconectó el anemómetro para esta prueba. TDS es la temperatura del DS18B20 en °C, TBMP del BMP180 en °C como asi PRES en hPa. Los otros parámetros indican calidad de la señal.
 
+Prueba de alcance
 
+Se realizaron dos pruebas exploratorias de alcance con Emisor y Receptor tal cual descriptos, sin repetidor: prueba en área urbana de barrio (Figura 2 izquierda) y área rural (Figura 2 derecha). En ambas se indica con el punto rojo la ubicación del emisor y con verde las ubicaciones alternativas hasta donde se obtuvo señal. En el área urbana el emisor se localizó a una altura de 4,5m del suelo y receptor a 1m del suelo mientras que en área rural el emisor estuvo a nivel de suelo y el receptor a una altura de 1m del suelo.
+
+<img width="768" height="466" alt="Alcances probados" src="https://github.com/user-attachments/assets/30ec4e75-321f-4ff7-9525-781f281acc5e" />
+
+Figura 2. Pruebas de alcance.
 
 
 
