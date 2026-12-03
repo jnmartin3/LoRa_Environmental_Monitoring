@@ -17,9 +17,10 @@ _Problemática abordada a resolver como trabajo de fin de curso_
 ---
 _Oportunidad_
 
-Los datos a ser transmitidos se limitan a cadenas de caracteres alfanuméricos que representan valores de variables ambientales (temperaturas, humedad, material particulado PM, velocidad y dirección de viento, entre otras). 
+Los datos a ser transmitidos se limitan a cadenas de caracteres alfanuméricos que representan valores de variables ambientales (temperaturas, humedad, material particulado PM, velocidad y dirección de viento, entre otras).
 
-Por esta razón la tecnología de radios LoRa es una opción interesante en ámbitos rurales o rur-urbanos, con [alcances probados de varias decenas de kilómetros en condiciones favorables](https://hackaday.com/2025/02/20/diy-yagi-antenna-sends-lora-signals-farther/).
+Por esta razón la tecnología de radios LoRa es una opción interesante en ámbitos rurales o rur-urbanos, con [alcances probados de varias decenas de kilómetros en condiciones favorables](https://hackaday.com/2025/02/20/diy-yagi-antenna-sends-lora-signals-farther/)
+
 ---
 _Desarrollo propuesto_
 
