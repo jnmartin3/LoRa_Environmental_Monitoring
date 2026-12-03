@@ -8,11 +8,24 @@ _**Resultados del proyecto de fin del Taller**_ de hardware científico abierto 
   Docentes: Pablo Cremades, Fernando Castro, Fabricio Cano.
 
 ---
-_Problemática abordada a resolver como trabajo de fin de curso_
+_Introducción_
 
-  El monitoreo ambiental en zonas remotas donde la disponibilidad de redes WiFi o telefonía celular es limitada, se hace necesario instalar redes de comunicación propias, de relativo bajo costo y confiables.
+En muchas ocasiones es necesario poder medir variables ambientales en el territorio desde periodos de tiempo de unas horas hasta varios meses o años. Por ejemplo, poder medir el [impacto ambiental humano en un territorio con una Estación de Monitoreo geoambiental](https://www.scielo.org.mx/pdf/rica/v41/0188-4999-rica-41-55355.pdf) o la [temperatura de los océanos como indicador de la productividad y estado ecosistémico](https://openwaterlogger.org/).
 
-  La opción del almacenamiento in situ en memorias SD, con recuperación periódica, es posible pero no permite monitorear el tiempo real una cantidad de puntos de monitoreo.
+---
+_¿Qué es?_
+
+---
+_Problemática detectada a resolver como trabajo de fin de curso_
+
+Este monitoreo en campo se puede realizar con almacenamiento in situ en memorias sólidas, cuyos datos se recuperan al visitar el sitio. Esto implica:
+•	asistir periódicamente a recuperar los datos de forma presencial para luego procesar en gabinete;
+•	los datos obtenidos son de eventos pasados y a veces bastante lejanos en el tiempo;
+•	se corre riesgo de perder los datos de grandes periodos si el adquisidor no estuvo funcionando bien.
+
+Las redes WiFi son claramente otra oportunidad para enviar datos en tiempo real desde los sensores en el campo al usuario, siempre que este disponible esta conectividad y que se considere estable a los fines de la adquisicón de los datos. Asociado a esto, de requerirse disponer un conjunto de sensores dispersos en un territorio, puede implicar cierta labor tener que buscar todas esas redes WiFi con sus credenciales e ir programando los adquisidores para que envíen los datos.
+
+La conectividad de los sensores via Bluetooth con un smartphone también resulta importante en este camino, requiriendo que existan usuarios de smartphones en cercanía y que éstos dispongan de su conectividad 4G o 5G activa, cosa que en muchas ocasiones de campo no es materia sencilla.
 
 ---
 _Oportunidad_
@@ -33,6 +46,21 @@ Las variables ambientales a monitorear son inicialmente, y a modo de primeras pr
 <img width="731" height="590" alt="Hardware" src="https://github.com/user-attachments/assets/a8f598bb-67ba-41bd-87b5-e72d5a1d9852" />
 
 Figura 1. Hardware utilizado.
+
+## Construir este sistemita
+
+## Usar este sistemita
+
+---
+_¿A quién está dirigido este desarrollo?_
+
+A toda aquella persona que necesite transmitir datos desde zonas remotas o sin acceso a redes de internet hacia sitios para su análisis y toma de decisión.
+
+<details><summary> Mas específicamente</summary>
+<p>
+Este desarrollo se pensó para un ámbito científico-académico con foco principal en las áreas de ambiente y agronomía, que requiere realizar mediciones de variables ambientales de forma periódica (temperatura, humedad, velocidad de viento, material particulado, entre otras).
+Los destinatarios son estudiantes, docentes, profesionales, investigadores, organizaciones ambientales o de competencia ambiental; pero también pueden ser procesos industriales que requieren poder monitorear a distancia cuando otras redes de comunicación no son posibles.
+</details>
 
 ---
 _Resultados al momento_
